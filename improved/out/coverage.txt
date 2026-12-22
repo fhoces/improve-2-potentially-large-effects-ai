@@ -1,0 +1,2 @@
+scored occupations that reach no employment row: ['45-3031']
+coverage: PASSED

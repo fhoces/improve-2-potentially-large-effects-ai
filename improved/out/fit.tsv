@@ -1,0 +1,9 @@
+fitted_on	form	a	b	r	sse	rmse	base_disp	base_non	base_re	base_net	chosen	match
+eight others	F1	1.7186	1.7214	0.2087	3.6752	0.3913	0.0995	1.1698	-0.0208	1.2485		False
+eight others	F2	1.7186	1.837	0.2087	1.6242	0.2601	0.0995	1.2483	-0.0208	1.327		False
+eight others	F3	1.7186	5.5964	0.2087	2.4927	0.3223	0.0995	1.3327	-0.0208	1.4114		False
+eight others	F4	1.7186	5.2561	0.2087	1.3308	0.2355	0.0995	1.2517	-0.0208	1.3304	deciding	False
+six others, without 20 and 30 years	F1	1.7144	1.7274	0.2085	3.6273	0.4489	0.0992	1.1738	-0.0207	1.2524		False
+six others, without 20 and 30 years	F2	1.7144	1.8492	0.2085	1.5701	0.2953	0.0992	1.2566	-0.0207	1.3351		False
+six others, without 20 and 30 years	F3	1.7144	5.666	0.2085	2.4264	0.3672	0.0992	1.3493	-0.0207	1.4278		False
+six others, without 20 and 30 years	F4	1.7144	5.2907	0.2085	1.2764	0.2663	0.0992	1.2599	-0.0207	1.3384		False

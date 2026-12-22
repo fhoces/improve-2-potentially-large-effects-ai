@@ -1,0 +1,42 @@
+Fixed on 22 December 2026, 05:07 (local time), before any exposure share or productivity number was computed.
+Known before: the report itself, and the bars of Exhibits 8 and 13 (the baseline bars too).
+
+STEP 1, exposure (default = the first reading)
+ E1 activities: the 13 of the Appendix (page 17). 41 activities in O*NET 27.2.
+ E2 weight of an activity in an occupation: importance (1 to 5) times level (0 to 7), as printed by O*NET.
+ E3 level rule: an exposed activity counts in full when its level is at most L, and not at all above. Baseline L = 4.
+ E4 essential: all 41 activities are kept.
+ E5 outdoor or physical occupations get zero: "Outdoors, Exposed to Weather" at 4 or more on its 1 to 5 scale, or one of four body
+    items (climbing, balance, kneeling or crouching, bending or twisting) at 3 ("about half the time") or more.
+ E6 scenarios of Exhibit 7: L = 2, 3, 4, 5, 6; robotics = E5 off at L = 4.
+ E7 several O*NET occupations in one 6-digit code: simple average. Broad OEWS codes: average of the detailed codes inside.
+ E8 employment: OEWS May 2021, detailed occupations. Employment with no score is left out of the shares.
+ E9 displaced: exposure 50 percent or more. Complemented: 10 to under 50. Unaffected: under 10.
+Variants, one at a time, in this order. A variant is kept only when BOTH the mean absolute error over the 22 groups of
+Exhibit 5 AND the one over the five other scenarios of Exhibit 7 fall. Never on the all-occupation 25 percent.
+ V1 level rule: an exposed activity counts up to level L (weight importance times min(level, L)) in place of all or nothing.
+ V2 essential: only activities with importance 3 ("important") or more.
+ V3 weight: importance^(2/3) times level^(1/3).
+ V4 physical rule: "Performing General Physical Activities" at importance 4 ("very important") or more in place of the body items.
+ V5 physical rule: "Outdoors" at 5 ("every day") rounded, that is 4.5 or more, in place of 4.
+ V6 physical rule: body items at 3.5 or more in place of 3.
+ For V4 to V6 the scenario error includes the level scenarios, so both tests apply.
+
+STEP 2, the three effects from printed inputs only (d and c computed in step 1, T = 10 years)
+ displacement = 100 d / T; non-displaced = 2.6 c (median of Exhibit 9) times 10 / T; reemployment = -0.1 times displacement
+ (all displaced find work 10 percent less productive: our number, "only slightly less productive", page 14).
+ Reported beside it, not adopted: the average 3.1 in place of 2.6.
+
+STEP 3, the fit to drawn values (deciding run, by the project lead's rulings)
+ At most three constants a, b, r, by least squares on the 24 drawn components of the EIGHT OTHER scenarios. The baseline is not in
+ the fit. The form with the smallest error on those 24 is taken, then the baseline is computed once.
+   displacement = a 100 d / T; reemployment = -r times displacement; non-displaced = one of
+   F1  b c 10/T            (same boost for each complemented worker)
+   F2  b c (L/4) 10/T      (boost grows with the difficulty AI can do)
+   F3  b x 10/T            (x = exposed work inside complemented occupations)
+   F4  b x (L/4) 10/T
+ Scenario settings: L = 2, 3, 5, 6 as in E6. No displacement: d = 0 and the displaced join the complemented. More displacement: the
+ cut at 40 percent in place of 50 (not printed, our choice). 20 and 30 years: T.
+ Warning set down now: the 20- and 30-year bars are the baseline divided by 2 and 3, so the baseline is not fully left out. The
+ same fit without them (18 components, six scenarios) is reported beside it.
+MATCH: net baseline between 1.44 and 1.56 (4 percent around the printed 1.5). No other form or constant is tried after the result.

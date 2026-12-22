@@ -1,0 +1,59 @@
+                                                     check  printed   ours   diff within_4_percent same_when_rounded
+0        occupations exposed, percent (page 6: two-thirds)     66.7  70.22   3.52            False             False
+1   exposed occupations at 25 to 50 percent (page 6: most)      NaN  98.86    NaN              NaN               NaN
+2                                            Exhibit 7, L2     14.0  14.30   0.30             True              True
+3                                            Exhibit 7, L3     20.0  20.26   0.26             True              True
+4                                            Exhibit 7, L4     25.0  24.12  -0.88             True             False
+5                                            Exhibit 7, L5     26.0  25.70  -0.30             True              True
+6                                            Exhibit 7, L6     27.0  26.00  -1.00             True             False
+7                                      Exhibit 7, robotics     35.0  35.02   0.02             True              True
+8                displaced, percent of employment (page 9)      7.0   0.58  -6.42            False             False
+9             complemented, percent of employment (page 9)     63.0  67.95   4.95            False             False
+10              unaffected, percent of employment (page 9)     30.0  31.47   1.47            False             False
+11                                     Exhibit 5, group 43     46.0  40.66  -5.34            False             False
+12                                     Exhibit 5, group 23     44.0  40.60  -3.40            False             False
+13                                     Exhibit 5, group 17     37.0  35.11  -1.89            False             False
+14                                     Exhibit 5, group 19     36.0  35.88  -0.12             True              True
+15                                     Exhibit 5, group 13     35.0  37.33   2.33            False             False
+16                                     Exhibit 5, group 21     33.0  34.47   1.47            False             False
+17                                     Exhibit 5, group 11     32.0  31.74  -0.26             True              True
+18                                     Exhibit 5, group 41     31.0  33.86   2.86            False             False
+19                                     Exhibit 5, group 15     29.0  37.50   8.50            False             False
+20                                     Exhibit 5, group 45     28.0  10.48 -17.52            False             False
+21                                     Exhibit 5, group 33     28.0  24.86  -3.14            False             False
+22                                     Exhibit 5, group 29     28.0  25.72  -2.28            False             False
+23                                     Exhibit 5, group 25     27.0  32.93   5.93            False             False
+24                                     Exhibit 5, group 31     26.0   5.00 -21.00            False             False
+25                                     Exhibit 5, group 27     26.0  31.07   5.07            False             False
+26                                     Exhibit 5, group 39     19.0  14.77  -4.23            False             False
+27                                     Exhibit 5, group 35     12.0  12.53   0.53            False             False
+28                                     Exhibit 5, group 53     11.0  16.20   5.20            False             False
+29                                     Exhibit 5, group 51      9.0  12.83   3.83            False             False
+30                                     Exhibit 5, group 47      6.0   4.48  -1.52            False             False
+31                                     Exhibit 5, group 49      4.0   4.75   0.75            False             False
+32                                     Exhibit 5, group 37      1.0   0.00  -1.00            False             False
+groups within 4 percent 2 | within 3 points 11 of 22 | mean absolute error 4.46 | correlation 0.865
+   group  unaffected  complemented  displaced
+0     37       100.0           0.0        0.0
+1     49        85.8          14.2        0.0
+2     47        85.4          14.6        0.0
+3     51        64.0          36.0        0.0
+4     53        39.5          60.5        0.0
+5     35        57.7          42.3        0.0
+6     39        53.3          46.7        0.0
+7     31        85.8          13.4        0.8
+8    all        31.5          68.0        0.6
+9     27        10.3          89.7        0.0
+10    29        23.5          76.5        0.0
+11    45        67.4          32.6        0.0
+12    33        21.2          78.8        0.0
+13    43         3.5          92.7        3.9
+14    19         2.4          97.6        0.0
+15    11         2.5          97.5        0.0
+16    17         0.0         100.0        0.0
+17    41         0.0         100.0        0.0
+18    23         0.0          98.7        1.3
+19    21         0.0         100.0        0.0
+20    13         0.0         100.0        0.0
+21    25         7.6          92.4        0.0
+22    15         0.0         100.0        0.0

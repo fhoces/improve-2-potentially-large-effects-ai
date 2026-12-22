@@ -1,0 +1,8 @@
+__pycache__/
+*.pdf
+*.zip
+# the public input files (addresses in improved/inputs/SOURCES.tsv) and the bars measured from the authors' report
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/out/exhibit13_bars.csv
+improved/out/exhibit8_bars.csv

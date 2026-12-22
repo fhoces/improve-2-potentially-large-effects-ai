@@ -1,0 +1,17 @@
+id	choice	default	kept after the six variants	stated by the authors?
+C1	O*NET release	27.2 (February 2023)	same	no; the release current at the date of the report
+C2	employment year	OEWS May 2021	same	no; the latest published at the date of the report
+C3	exposed activities	the 13 of the Appendix, of 41 in O*NET 27.2	same	yes, but the report says "out of 39" (page 5)
+C4	weight of an activity	importance times level	same	in words only, "importance- and complexity-weighted" (page 5)
+C5	difficulty rule	an activity counts in full when its level is 4 or less, else not at all	an activity counts up to level 4: importance times min(level, 4)	"up to a difficulty of 4" (page 5); both readings fit the words
+C6	essential tasks	all 41 activities	same	"essential work tasks" (page 5), no rule. Kept as it is, the word has no effect here; the variant with importance 3 or more gives it one, and gives 11.5 percent displaced
+C7	outdoor work	"Outdoors, Exposed to Weather" 4 or more on 1 to 5: exposure zero	4.5 or more	"a significant share", no threshold (page 5)
+C8	physical labor	climbing, balance, kneeling or bending at 3 or more (about half the time): exposure zero	same	no item and no threshold (page 5)
+C9	scenarios of Exhibit 7	level 2, 3, 4, 5, 6; robotics = C7 and C8 off	same	2, 4 and 6 stated (page 14); 3 and 5 ours
+C10	occupation codes	simple average of O*NET occupations in a six-digit code; combined codes take the average inside (three of them, 21-1018, 51-2028 and 53-1047, were left out by an error until the second check)	same	no
+C11	employment with no O*NET score	left out (6.4 percent of employment)	same	no
+C12	displaced, complemented, unaffected	50 percent or more; 10 to under 50; under 10	same	yes, for illustration (page 9)
+C13	three effects from printed inputs	displaced share / T; complemented share times 2.6; minus 10 percent of the displacement effect	not applicable	effects named, no formula (page 14); 2.6 is the median of Exhibit 9
+C14	fit to drawn values	four forms, at most three constants, on the 24 bars of the eight other scenarios	not applicable	no
+C15	"More labor displacement"	displaced from 40 percent exposure	not applicable	no value printed
+C16	main output and match rule	net baseline boost, 1.44 to 1.56 (4 percent around 1.5)	not applicable	not applicable

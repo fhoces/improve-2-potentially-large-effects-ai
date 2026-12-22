@@ -1,0 +1,2 @@
+wrote exhibit13_bars.csv: 9 scenarios
+wrote exhibit8_bars.csv: 23 groups
