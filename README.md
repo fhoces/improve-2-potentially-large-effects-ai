@@ -6,7 +6,7 @@ Global Economics Analyst, 26 March 2023.
 
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the
 report by the census project, that computes the share of US work exposed to AI and a first written version of the report's boost to US
-labor productivity growth. The project lead ruled that the study scores 4 of 7 in the census, with the marks "our code", "our formula for
+labor productivity growth. The project lead ruled that the study scores 3 of 6 in the census, with the marks "our code", "our formula for
 the last step" and "fitted to drawn values". It holds none of the authors' materials and no input data.
 
 ## Where to get the original materials
