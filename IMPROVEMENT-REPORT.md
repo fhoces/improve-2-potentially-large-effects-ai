@@ -6,7 +6,7 @@
 | Authors | Jan Hatzius, Joseph Briggs, Devesh Kodnani and Giovanni Pierdomenico, Goldman Sachs, 2023 |
 | Version used | Global Economics Analyst, 26 March 2023, PDF edition, https://www.gspublishing.com/content/research/en/reports/2023/03/27/d64e052b-0f6e-45d7-967b-d7be35fabd16.pdf |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 3 of 6: the chain runs from public data and the main number does not match; marks "our code", "our formula for the last step" and "fitted to drawn values". The project lead ruled on 22 December 2026 that the score is 2 and not 3, because the report does not state its last step, so the project had to write it and fit it to the bars of its charts: a run of that is not a run of the study's own chain (section 6) |
+| Census score after | 3 of 6: the chain runs from public data and the main number does not match; marks "our code", "our formula for the last step" and "fitted to drawn values". The project lead ruled on 22 December 2026 that the score is 3 and not 4, because the report does not state its last step, so the project had to write it and fit it to the bars of its charts: a run of that is not a run of the study's own chain (section 6) |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 20 November 2026) and Claude Opus 5.6 (code, checks, report), checked and corrected by a second agent of the same model, under the census project's improvement protocol |
 | Cost | 3.99 dollars at API list prices: 2.21 for the code and its checks and 1.78 for the second check |
@@ -152,7 +152,7 @@ All are in `out/choices.tsv`. The ones that matter most:
   productive" (page 14).
 - **"More labor displacement"** has no printed setting. A line at 40 percent is used.
 - **The match rule** of 4 percent around 1.5. The project lead has not confirmed it for this study.
-- **The level.** The project lead ruled on 22 December 2026 that the score is 2 of 6 and not 3. The reason: the report does not state its last step, so the
+- **The level.** The project lead ruled on 22 December 2026 that the score is 3 of 6 and not 4. The reason: the report does not state its last step, so the
   project had to write it and fit it to the bars of its charts, and a run of that is not a run of the study's own chain. The facts behind the other
   reading stay here. The census scale gives 4 of 6 when the whole chain runs and misses, and 3 of 6 when new code exists but the chain does not reach the main
   number. Here the chain does run, from public files to the sum of Exhibit 13, so the rule as written would give 5. The project lead had also ruled earlier that a
